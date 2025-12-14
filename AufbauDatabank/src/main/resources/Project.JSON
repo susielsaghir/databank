@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Klettergurt Basic",
+    "price": 49.99,
+    "active": true // im Shop verfügbar oder verkaufbar
+  },
+  {
+    "id": 2,
+    "name": "Sicherungsgerät Pro",
+    "price": 89.5,
+    "active": false //nicht verfügbar oder aus dem Sortiment entfernt
+  }
+]
